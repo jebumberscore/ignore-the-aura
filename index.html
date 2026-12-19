@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>gobbleygoo</title>
+    </head>
+    <body>
+        
+        <h1 style="text-align: center;" id="text1"><b>wellcome</b></h1>
+        <div style="text-align: center;"><button type="button" onclick="doShit()"><img src="evil-levy.png" alt="the aura famer" id="image1"></button></div>
+    </body>
+</html>
+<script>
+    var theRook = new Audio('theRook.mp3');
+    function doShit()
+    {
+        document.getElementById('text1').innerHTML = 'he sacrifices THE ROOK!!!!';
+        document.getElementById('image1').src = "good-levy.png";
+        theRook.play();
+    }
+</script>
