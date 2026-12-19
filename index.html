@@ -11,11 +11,23 @@
     </body>
 </html>
 <script>
+    var x = 0;
     var theRook = new Audio('theRook.mp3');
+    var why = new Audio('whyy.wav');
     function doShit()
     {
-        document.getElementById('text1').innerHTML = 'he sacrifices THE ROOK!!!!';
-        document.getElementById('image1').src = "good-levy.png";
-        theRook.play();
+        x += 1;
+        if (x != 2) {
+            document.getElementById('text1').innerHTML = 'he sacrifices THE ROOK!!!!';
+            document.getElementById('image1').src = "good-levy.png";
+            theRook.play();
+        }
+
+        if (x == 2) {
+            document.getElementById('image1').src = "evil-levy.png";
+            document.getElementById('text1').innerHTML = '';
+            why.play();
+            x = 0;            
+        }
     }
 </script>
