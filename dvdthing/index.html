@@ -9,12 +9,15 @@
     var pointcouter = document.getElementById("pointcouter")
     var points = 0
     function move() {
-        y = (Math.floor(Math.random() * 10)) * 100;
-        x = (Math.floor(Math.random() * 10)) * 100;
-        console.log(x, y);
-        dvd.style.top = String(y) + "px";
-        dvd.style.right = String(x) + "px";
-        points += 1
-        pointcouter.innerHTML = "points = " + String(points)
+
     }
+        setInterval(() => {
+            y = (Math.floor(Math.random() * 10)) * 100;
+            x = (Math.floor(Math.random() * 10)) * 100;
+            console.log(x, y);
+            dvd.style.top = String(y) + "px";
+            dvd.style.right = String(x) + "px";
+            points += 1
+            pointcouter.innerHTML = "points = " + String(points)
+        }, 100);
 </script>
