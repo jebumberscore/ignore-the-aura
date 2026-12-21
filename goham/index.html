@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>gobbleygoo</title>
+    </head>
+    <body>
+        <a href=".." style="text-align: center;"><h1>go back</h1></a>
+        <div style="position: absolute; right: 100; top: 0;"><h1>gotham room</h1></div>
+        <hr>
+        <h1 style="text-align: center;" id="text1"><b>wellcome</b></h1>
+        <div style="text-align: center;"><button type="button" onclick="doShit()"><img src="evil-levy.png" alt="the aura famer" id="image1"></button></div>
+    </body>
+</html>
+<script>
+    var x = 0;
+    var theRook = new Audio('theRook.mp3');
+    var why = new Audio('whyy.wav');
+    function doShit()
+    {
+        x += 1;
+        if (x != 2) {
+            document.getElementById('text1').innerHTML = 'he sacrifices THE ROOK!!!!';
+            document.getElementById('image1').src = "good-levy.png";
+            theRook.play();
+        }
+
+        if (x == 2) {
+            document.getElementById('image1').src = "evil-levy.png";
+            document.getElementById('text1').innerHTML = '';
+            why.play();
+            x = 0;            
+        }
+    }
+</script>
