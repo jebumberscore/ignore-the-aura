@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head><title>dvd aura thing</title></head>
+    <h1 id="pointcouter">points = 0</h1>
+    <div id="dvd" style="position: absolute;"><button type="button" onclick="move()"><img src="dvd_logo.png" alt=""></button></div>
+</html>
+<script>
+    var dvd = document.getElementById("dvd")
+    var pointcouter = document.getElementById("pointcouter")
+    var points = 0
+    function move() {
+        y = (Math.floor(Math.random() * 10)) * 100;
+        x = (Math.floor(Math.random() * 10)) * 100;
+        console.log(x, y);
+        dvd.style.top = String(y) + "px";
+        dvd.style.right = String(x) + "px";
+        points += 1
+        pointcouter.innerHTML = "points = " + String(points)
+    }
+</script>
